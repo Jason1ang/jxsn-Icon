@@ -10,6 +10,18 @@
       "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Apple_TV.svg"
     },
     {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Disney.png"
+    },
+    {
+      "name": "Disney1",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Disney1.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/HBO.png"
+    },
+    {
       "name": "HBO",
       "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/HBO.svg"
     },
@@ -19,7 +31,19 @@
     },
     {
       "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Netflix.png"
+    },
+    {
+      "name": "Netflix",
       "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Netflix.svg"
+    },
+    {
+      "name": "apple tv",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/apple%20tv.png"
+    },
+    {
+      "name": "hulu",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/hulu.png"
     }
   ]
 }
