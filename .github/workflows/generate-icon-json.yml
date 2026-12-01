@@ -1,0 +1,43 @@
+name: Generate icon.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "icons/**"
+      - "scripts/generate_icon_json.py"
+      - ".github/workflows/generate-icon-json.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate icon.json
+        run: python scripts/generate_icon_json.py
+
+      - name: Commit icon.json if changed
+        run: |
+          if git diff --quiet -- icon.json; then
+            echo "icon.json is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icon.json
+          git commit -m "chore: update icon.json"
+          git push
