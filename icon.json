@@ -44,6 +44,18 @@
     {
       "name": "hulu",
       "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/hulu.png"
+    },
+    {
+      "name": "sparkcloud",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/sparkcloud.png"
+    },
+    {
+      "name": "sparkcloud1",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/sparkcloud1.png"
+    },
+    {
+      "name": "吹雪云",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/%E5%90%B9%E9%9B%AA%E4%BA%91.png"
     }
   ]
 }
