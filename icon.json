@@ -2,6 +2,10 @@
   "name": "jxsn-Icon",
   "icons": [
     {
+      "name": "115",
+      "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/115.png"
+    },
+    {
       "name": "Apple TV+",
       "url": "https://raw.githubusercontent.com/Jason1ang/jxsn-Icon/main/icons/Apple%20TV%2B.svg"
     },
